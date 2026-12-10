@@ -1,4 +1,13 @@
+import type { Metadata } from 'next';
 import Error from '@/views/Error';
+
+export const metadata: Metadata = {
+  title: 'Scan error',
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 const qrReasonMap: Record<string, string> = {
   not_found: 'qr_not_found',
